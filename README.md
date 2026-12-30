@@ -14,14 +14,55 @@ If the hide time is later than the allow time, that block runs through midnight 
 
 ## First launch
 
-1. Install the app and open HideMe.
-2. Choose a 4-digit PIN, then enter it again.
-3. Tap **Turn HideMe on**.
-4. On the system screen, allow the HideMe accessibility service.
+You only need to do this once. It takes a few minutes, and you can do all of it on your phone. The names of some buttons may look a little different on your phone.
 
-Android shows this description before the service starts: HideMe, by PrimeByte Pvt Ltd, notices when YouTube opens and leaves it during the hours you choose. It does not read what is on screen.
+### Install HideMe
 
-HideMe only watches `com.google.android.youtube`.
+1. On your phone, open the [HideMe download page](https://github.com/pragalathan/hide-me/releases/latest).
+2. Under **Assets**, tap the file whose name starts with **HideMe** and ends in **.apk**. If your browser warns that the file might be harmful, tap **Download anyway**.
+3. When the download finishes, tap **Open**. You can also find the file later in your **Downloads** folder.
+4. If your phone asks for permission to install unknown apps, tap **Settings**, turn on **Allow from this source**, and go back.
+5. Tap **Install**.
+
+If HideMe installs, skip ahead to [Turn HideMe on](#turn-hideme-on).
+
+### If Play Protect blocks the install
+
+Some phones show a Play Protect message such as **App blocked to protect your device**, followed by **App not installed**. Google shows this for many apps downloaded outside the Play Store that use accessibility. HideMe needs accessibility to notice when YouTube opens.
+
+If you see **More details**, tap it and then tap **Install anyway**. If that option is missing, pause Play Protect for a moment:
+
+1. Open the **Play Store** app.
+2. Tap your profile picture in the top right corner.
+3. Tap **Play Protect**.
+4. Tap the settings gear in the top right corner.
+5. Turn off **Scan apps with Play Protect**. If asked, choose **Pause**. If there is no pause option, choose **Turn off**. Your phone may ask for your screen lock.
+6. Go back to your **Downloads** folder, tap the HideMe file, and tap **Install**.
+7. Once HideMe is installed, return to the same Play Protect screen and turn **Scan apps with Play Protect** back on. This keeps your phone protected.
+
+### Turn HideMe on
+
+1. Open HideMe.
+2. Choose a 4-digit PIN, then enter it again. Remember this PIN, because you will need it each time you open HideMe.
+3. Tap **Turn HideMe on**. Your phone opens its accessibility settings.
+4. Tap **HideMe**. On some phones it is inside **Installed apps** or **Downloaded apps**.
+5. Turn on the switch and tap **Allow**.
+6. Go back to HideMe and enter your PIN.
+
+Before you turn it on, your phone shows this message: “HideMe, by PrimeByte Pvt Ltd, uses this service to notice when YouTube opens. During the hours you choose, it leaves YouTube. It does not read what is on screen.”
+
+HideMe only watches the official YouTube app.
+
+### If the HideMe switch is greyed out
+
+Android may lock the switch and show a message about restricted settings. To unlock it:
+
+1. Tap the greyed-out **HideMe** entry once and close the message. This step makes the unlock option appear.
+2. Open your phone’s **Settings** app.
+3. Tap **Apps**, then **HideMe**. You may need to tap **See all apps** first.
+4. Tap the three dots in the top right corner, then tap **Allow restricted settings**. On some phones this option is on the page itself.
+5. Confirm with your phone’s screen lock.
+6. Go back to HideMe, enter your PIN, tap **Turn HideMe on**, and turn on the switch.
 
 ## Pause for a banking app
 
